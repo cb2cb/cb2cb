@@ -1,6 +1,6 @@
 # Hej, jag är Christian 👋
 
-Junior **BI-utvecklare och data engineer** i Göteborg. Jag bygger hela kedjan, från pipelines i Databricks till Power BI och AI-lösningar. Jag har en kandidatexamen i socialantropologi, så jag börjar med människorna: vad behöver de egentligen av datan?
+Junior **BI-utvecklare och data engineer** i Göteborg. Jag bygger hela kedjan, från pipelines i Databricks till Power BI och AI-lösningar.
 
 **Databricks · Python · SQL · Power BI (DAX, Power Query) · Azure Data Lake · Delta Lake · RAG/LLM · FastAPI · Supabase · Claude Code**
 
